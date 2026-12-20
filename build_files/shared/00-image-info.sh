@@ -9,10 +9,10 @@ echo "===Generating image info==="
 
 source /usr/lib/os-release
 
-HOME_URL="https://github.com/zelikos/zeliblue"
-DOCUMENTATION_URL="https://github.com/zelikos/zeliblue/blob/main/README.md"
-SUPPORT_URL="https://github.com/zelikos/zeliblue/issues"
-BUG_REPORT_URL="https://github.com/zelikos/zeliblue/issues"
+HOME_URL="https://codeberg.org/zelikos/zeliblue"
+DOCUMENTATION_URL="https://codeberg.org/zelikos/zeliblue/src/branch/main/README.md"
+SUPPORT_URL="https://codeberg.org/zelikos/zeliblue/issues"
+BUG_REPORT_URL="https://codeberg.org/zelikos/zeliblue/issues"
 
 IMAGE_INFO="/usr/share/zeliblue/image-info.json"
 IMAGE_REF="ostree-image-signed:docker://ghcr.io/$IMAGE_VENDOR/$IMAGE_NAME"
