@@ -24,4 +24,6 @@ OVERRIDES=(
 dnf5 distro-sync --skip-unavailable -y --repo='fedora-multimedia' "${OVERRIDES[@]}"
 
 # Replace podman provided policy.json with ublue-os one.
-mv /usr/etc/containers/policy.json /etc/containers/policy.json
+# Remove /usr/etc after as it is unallowed by bootc.
+mv /usr/etc/containers/policy.json /etc/containers/policy.json && \
+rm -r /usr/etc
