@@ -37,6 +37,9 @@ Branch=stable
 [Flatpak Preinstall org.gnome.Maps]
 Branch=stable
 
+[Flatpak Preinstall org.gnome.NautilusPreviewer]
+Branch=stable
+
 [Flatpak Preinstall org.gnome.Snapshot]
 Branch=stable
 
