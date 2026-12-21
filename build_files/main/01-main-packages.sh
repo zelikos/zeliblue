@@ -12,6 +12,7 @@ echo "===Installing packages==="
 dnf5 -y install \
   fastfetch \
   fish \
+  gcc \
   iwd \
   intel-lpmd
 
